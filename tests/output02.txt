@@ -1,0 +1,2 @@
+Enter input file name: Figure with max area: Rectangle(10, 5), area = 50.000
+Figure with max perimeter: Rectangle(10, 5), perimeter = 30.000

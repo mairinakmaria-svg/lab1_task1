@@ -1,0 +1,5 @@
+Triangle 3 4 5
+Rectangle 2 6
+Circle 4
+Parallelogram 5 3 2
+Trapeze 8 4 3 3

@@ -1,0 +1,3 @@
+Rectangle 10 5
+Circle 2
+Triangle 6 8 10

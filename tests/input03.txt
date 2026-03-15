@@ -1,0 +1,3 @@
+Parallelogram 7 4 3
+Trapeze 10 6 5 5
+Circle 6
